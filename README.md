@@ -8,13 +8,21 @@ The Synthetic PHP Payload Dataset (PHP-1000) is a synthetically generated and la
 
 The dataset contains 1,000 PHP payload samples, including 800 malicious and 200 benign samples. Malicious samples represent various potentially harmful PHP code patterns, while benign samples represent legitimate PHP programming operations.
 
+## Dataset Generation
+
+This dataset was synthetically generated using artificial intelligence-based large language models (LLMs). The generation process focused on producing PHP code snippets representing both malicious and benign programming patterns.
+
+The generated samples were organized into a structured CSV dataset containing PHP payloads and their corresponding binary class labels.
+
+The dataset does not contain real-world attack traffic, production application logs, or code collected from compromised systems. Due to its AI-generated nature, the dataset may contain repetitive patterns, generation biases, and limited representation of real-world cybersecurity scenarios. These limitations should be considered when interpreting experimental results and evaluating the generalizability of trained models.
+
 ## Dataset Characteristics
 
 | Property | Description |
 |---|---|
 | File name | php_payloads_1000.csv |
 | File format | CSV |
-| Data generation | Synthetic |
+| Data generation | Synthetic (LLM-generated) |
 | Programming language | PHP |
 | Total samples | 1,000 |
 | Malicious samples | 800 (80%) |
