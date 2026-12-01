@@ -89,3 +89,12 @@ If you use this dataset in your research, please cite it as follows:
 Aydın, A., Deveci, T. F., Işık, M., & Yalçınkaya, M. A. (2026). *Synthetic PHP Payload Dataset (PHP-1000)* (Version 1.0.0) [Data set]. GitHub. https://github.com/USERNAME/synthetic-php-payload-dataset
 
 Citation metadata is also available in the [CITATION.cff](CITATION.cff) file.
+
+## Authors
+
+- Alperen Aydın
+- Tolga Fatih Deveci
+- Murat Işık
+- Mehmet Ali Yalçınkaya
+
+**Affiliation:** Kırşehir Ahi Evran University, Kırşehir, Türkiye.
