@@ -10,9 +10,9 @@ The dataset contains 1,000 PHP payload samples, including 800 malicious and 200 
 
 ## Dataset Generation
 
-This dataset was synthetically generated using artificial intelligence-based large language models (LLMs). The generation process focused on producing PHP code snippets representing both malicious and benign programming patterns.
+As no suitable publicly available dataset of PHP code-injection payloads could be identified during the study, this dataset was synthetically generated using Claude Sonnet 4.6 (Anthropic) on April 23, 2026. The generation process focused on producing PHP code snippets representing both malicious and benign programming patterns.
 
-The generated samples were organized into a structured CSV dataset containing PHP payloads and their corresponding binary class labels.
+The generated samples were organized into a structured CSV dataset containing PHP payloads and their corresponding binary class labels. The exact prompt used during the generation process was not retained.
 
 The dataset does not contain real-world attack traffic, production application logs, or code collected from compromised systems. Due to its AI-generated nature, the dataset may contain repetitive patterns, generation biases, and limited representation of real-world cybersecurity scenarios. These limitations should be considered when interpreting experimental results and evaluating the generalizability of trained models.
 
@@ -23,6 +23,9 @@ The dataset does not contain real-world attack traffic, production application l
 | File name | php_payloads_1000.csv |
 | File format | CSV |
 | Data generation | Synthetic (LLM-generated) |
+| AI model | Claude Sonnet 4.6 |
+| Model provider | Anthropic |
+| Data generation date | April 23, 2026 |
 | Programming language | PHP |
 | Total samples | 1,000 |
 | Malicious samples | 800 (80%) |
