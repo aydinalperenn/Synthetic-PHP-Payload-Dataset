@@ -1,5 +1,7 @@
 # Synthetic PHP Payload Dataset (PHP-1000)
 
+A synthetic cybersecurity dataset containing 1,000 labeled PHP payloads (800 malicious and 200 benign) for machine learning-based malicious code detection, web shell detection research, and binary classification.
+
 ## Overview
 
 The Synthetic PHP Payload Dataset (PHP-1000) is a synthetically generated and labeled cybersecurity dataset designed for the binary classification of malicious and benign PHP code snippets. The dataset aims to support research and development in machine learning, deep learning, natural language processing, source code analysis, and automated malicious code detection.
