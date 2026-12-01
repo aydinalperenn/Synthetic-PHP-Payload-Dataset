@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset in your research, please cite it using the following metadata."
+title: "Synthetic PHP Payload Dataset (PHP-1000)"
+type: dataset
+authors:
+  - family-names: "Aydın"
+    given-names: "Alperen"
+    affiliation: "Kırşehir Ahi Evran University"
+  - family-names: "Deveci"
+    given-names: "Tolga Fatih"
+    affiliation: "Kırşehir Ahi Evran University"
+  - family-names: "Işık"
+    given-names: "Murat"
+    affiliation: "Kırşehir Ahi Evran University"
+  - family-names: "Yalçınkaya"
+    given-names: "Mehmet Ali"
+    affiliation: "Kırşehir Ahi Evran University"
+version: "1.0.0"
+date-released: 2026-12-01
+license: CC-BY-4.0
+abstract: "A synthetic cybersecurity dataset containing 1,000 labeled PHP payloads, including 800 malicious and 200 benign samples, for malicious code detection and binary classification."
+keywords:
+  - PHP
+  - Cybersecurity
+  - Synthetic Dataset
+  - Machine Learning
+  - Deep Learning
+  - Malicious Code Detection
+  - Web Shell Detection
+  - Binary Classification
+  - Static Code Analysis
+  - Source Code Analysis
+url: "https://github.com/aydinalperenn/synthetic-php-payload-dataset"
