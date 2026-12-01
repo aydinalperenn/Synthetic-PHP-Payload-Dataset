@@ -35,6 +35,9 @@ The dataset does not contain real-world attack traffic, production application l
 | Classification type | Binary classification |
 | Learning paradigm | Supervised learning |
 | Class distribution | Imbalanced (4:1) |
+| Version | 1.0.0 |
+| Release date | December 1, 2026 |
+| License | CC BY 4.0 |
 
 ## Download
 
@@ -85,6 +88,8 @@ The dataset contains duplicate records and an imbalanced class distribution. Res
 The assigned labels represent the intended classification of synthetic samples rather than independently verified runtime behavior.
 
 Differences in payload length and recurring synthetic code patterns may introduce classification biases. Researchers should consider these potential biases when designing experiments and interpreting model performance.
+
+To prevent data leakage, identical payloads should not appear in both training and test sets. Duplicate removal or grouped data splitting based on unique payloads is recommended.
 
 ## Disclaimer
 
