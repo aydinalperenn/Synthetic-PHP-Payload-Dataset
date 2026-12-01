@@ -28,6 +28,12 @@ The dataset contains 1,000 PHP payload samples, including 800 malicious and 200 
 | Learning paradigm | Supervised learning |
 | Class distribution | Imbalanced (4:1) |
 
+## Download
+
+The complete dataset is available in CSV format:
+
+[Download PHP-1000 Dataset](https://raw.githubusercontent.com/aydinalperenn/Synthetic-PHP-Payload-Dataset/main/php_payloads_1000.csv)
+
 ## Dataset Structure
 
 The dataset consists of two columns:
@@ -69,6 +75,8 @@ This dataset was synthetically generated and does not represent a collection of 
 The dataset contains duplicate records and an imbalanced class distribution. Researchers are encouraged to consider duplicate removal, data leakage prevention, class imbalance handling, and appropriate evaluation metrics before training and evaluating classification models.
 
 The assigned labels represent the intended classification of synthetic samples rather than independently verified runtime behavior.
+
+Differences in payload length and recurring synthetic code patterns may introduce classification biases. Researchers should consider these potential biases when designing experiments and interpreting model performance.
 
 ## Disclaimer
 
