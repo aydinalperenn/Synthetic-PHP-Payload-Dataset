@@ -73,3 +73,9 @@ The assigned labels represent the intended classification of synthetic samples r
 ## Disclaimer
 
 This dataset is provided for academic research, educational purposes, and defensive cybersecurity applications. The PHP payloads should be treated as untrusted text and should not be executed in production or uncontrolled environments.
+
+## License
+
+This dataset is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) License.
+
+For more information, see the [LICENSE](LICENSE) file or visit https://creativecommons.org/licenses/by/4.0/.
