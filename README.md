@@ -79,3 +79,13 @@ This dataset is provided for academic research, educational purposes, and defens
 This dataset is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) License.
 
 For more information, see the [LICENSE](LICENSE) file or visit https://creativecommons.org/licenses/by/4.0/.
+
+## Citation
+
+If you use this dataset in your research, please cite it as follows:
+
+**APA (7th Edition)**
+
+Aydın, A., Deveci, T. F., Işık, M., & Yalçınkaya, M. A. (2026). *Synthetic PHP Payload Dataset (PHP-1000)* (Version 1.0.0) [Data set]. GitHub. https://github.com/USERNAME/synthetic-php-payload-dataset
+
+Citation metadata is also available in the [CITATION.cff](CITATION.cff) file.
