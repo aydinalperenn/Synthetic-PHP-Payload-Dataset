@@ -86,7 +86,7 @@ If you use this dataset in your research, please cite it as follows:
 
 **APA (7th Edition)**
 
-Aydın, A., Deveci, T. F., Işık, M., & Yalçınkaya, M. A. (2026). *Synthetic PHP Payload Dataset (PHP-1000)* (Version 1.0.0) [Data set]. GitHub. https://github.com/USERNAME/synthetic-php-payload-dataset
+Aydın, A., Deveci, T. F., Işık, M., & Yalçınkaya, M. A. (2026). *Synthetic PHP Payload Dataset (PHP-1000)* (Version 1.0.0) [Data set]. GitHub. https://github.com/aydinalperenn/Synthetic-PHP-Payload-Dataset
 
 Citation metadata is also available in the [CITATION.cff](CITATION.cff) file.
 
