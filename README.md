@@ -89,3 +89,13 @@ If you use this dataset in your research, please cite it as follows:
 Aydın, A., Deveci, T. F., Işık, M., & Yalçınkaya, M. A. (2026). *Synthetic PHP Payload Dataset (PHP-1000)* (Version 1.0.0) [Data set]. GitHub. https://github.com/USERNAME/synthetic-php-payload-dataset
 
 Citation metadata is also available in the [CITATION.cff](CITATION.cff) file.
+
+@misc{aydin2026php1000,
+  author    = {Aydın, Alperen and Deveci, Tolga Fatih and Işık, Murat and Yalçınkaya, Mehmet Ali},
+  title     = {Synthetic PHP Payload Dataset (PHP-1000)},
+  year      = {2026},
+  version   = {1.0.0},
+  publisher = {GitHub},
+  url       = {https://github.com/USERNAME/synthetic-php-payload-dataset},
+  note      = {Dataset, CC BY 4.0}
+}
